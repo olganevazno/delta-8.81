@@ -1,0 +1,14 @@
+{
+    "$extends": "./party.json",
+    "serverName": "Delta Arena - PARTY 2",
+    "worldPlayerBotsPerWorld": 5,
+    "pelletGrowTicks": 3000,
+    "virusMinCount": 10,
+    "virusFeedSpawnProtectionMs": 3000,
+    "playerSplitCap": 1,
+    "worldScramblingEnabled": true,
+    "playerSpawnMultiAtCursor":true,
+    "playerSpawnMultiAtCursorDistance": 2.5,
+    "playerSpawnMultiNear":true,
+    "playerSpawnSpectAtCursor": true
+}

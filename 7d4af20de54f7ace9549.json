@@ -1,0 +1,9 @@
+{
+    "$extends": "./party.json",
+    "serverName": "Delta Arena - PARTY 1",
+    "worldScramblingEnabled": true,
+    "playerSpawnMultiAtCursor":true,
+    "playerSpawnMultiAtCursorDistance": 2.5,
+    "playerSpawnMultiNear":true,
+    "playerSpawnSpectAtCursor": true
+}

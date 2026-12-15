@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html class="notranslate" translate="no" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="google" content="notranslate">
+    <title>Agario - Delta 8.8 Local</title>
+    <meta name="theme-color" content="#000000">
+    <meta http-equiv="x-ua-compatible" content="IE=edge">
+    <meta name="viewport" content="minimal-ui, width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <base href="/v7/">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            overflow: hidden;
+            height: 100%;
+        }
+        #app_canvas, #app_ui {
+            position: absolute;
+            inset: 0;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Montserrat&family=Ubuntu:wght@400;700&family=Roboto:wght@400;700&family=Oswald:wght@400;700&family=Press+Start+2P&family=Pacifico&family=Titillium+Web&family=Exo+2:wght@400;600&family=Play:wght@400;700&display=swap">
+    <link rel="stylesheet" crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+    <link rel="stylesheet" crossorigin="anonymous" href="assets/hint.css">
+    <link rel="stylesheet" crossorigin="anonymous" href="assets/icons.css">
+    <script src="lib/script_cry.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.0/howler.min.js" crossorigin="anonymous"></script>
+    <script src="https://accounts.google.com/gsi/client" id="__GAPI"></script>
+</head>
+<body>
+    <div id="app_canvas"></div>
+    <div id="app_ui" ></div>
+    <script>
+        (function () {
+            var uiHost = document.getElementById('app_ui');
+            if (!document.getElementById('app_canvas')) {
+                var canvasHost = document.createElement('div');
+                canvasHost.id = 'app_canvas';
+                document.body.insertBefore(canvasHost, document.body.firstChild);
+            }
+            if (!uiHost) {
+                uiHost = document.createElement('div');
+                uiHost.id = 'app_ui';
+                document.body.appendChild(uiHost);
+            }
+    uiHost.addEventListener('contextmenu', (e) => {
+        if (e.target.closest('.huds-top-left')) return;
+        if (e.target.closest('.huds-bottom-left')) return;
+        if (e.target.closest('.menu-panel')) return;
+        e.preventDefault();
+    });
+        })();
+    </script>
+    <script src="delta_ws_tap.js"></script>
+    <script charset="utf-8" src="460bd9e6c204e3e54f5c.runtimechunk~index.js"></script>
+    <script charset="utf-8" src="460bd9e6c204e3e54f5c.85.js"></script>
+    <script charset="utf-8" src="460bd9e6c204e3e54f5c.487.js"></script>
+    <script charset="utf-8" src="460bd9e6c204e3e54f5c.515.js"></script>
+    <script charset="utf-8" src="460bd9e6c204e3e54f5c.o1cc5e.js"></script>
+    <script charset="utf-8" src="460bd9e6c204e3e54f5c.styles.js"></script>
+    <script charset="utf-8" src="460bd9e6c204e3e54f5c.index.js"></script>
+    <script>
+        console.log('[Delta 8.8 Local] Client loaded from local server');
+    </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+    "$extends": "./ffa.json",
+    "serverName": "Delta Arena - JFFA",
+    "worldPlayersPerController": 1
+}
