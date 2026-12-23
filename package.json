@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@babel/core": "^7.29.19",
+    "@babel/preset-env": "^7.29.17",
+    "prettier": "^3.10.3",
+    "webcrack": "^2.15.1"
+  }
+}
