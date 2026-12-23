@@ -1,5 +1,2 @@
-node_modules/
-deobf.js
-deobf2.js
-deobf3.js
-deobfuscated/
+*.log
+work/
